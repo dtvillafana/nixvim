@@ -6,8 +6,8 @@
       src = pkgs.fetchFromGitHub {
         owner = "sotte";
         repo = "presenting.nvim";
-        rev = "master";
-        hash = "sha256-nAOKUW01KyC5kCP86s0KUsNPfb9wWngDNH3KWvKBwo8=";
+        rev = "1b3cbf2ad1b1684a80f42bee368f2f1848aef6d3";
+        hash = "sha256-7axVpL0rKMjn0tpV8dKUagROTxLUgM138aszmLXhWsg=";
       };
     })
   ];
