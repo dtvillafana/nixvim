@@ -3,8 +3,11 @@
 
     -- Detect if we're running in WSL
     local is_wsl = vim.loop.os_uname().release:match("microsoft")
+    local is_ssh = (vim.env.SSH_TTY or "") ~= "" or (vim.env.SSH_CONNECTION or "") ~= ""
 
-    if is_wsl then
+    -- Remote wl-copy/xclip target the remote desktop, not the SSH client's
+    -- clipboard. Force OSC 52 even when the remote host has a display socket.
+    if is_wsl or is_ssh then
         vim.g.clipboard = {
           name = 'OSC 52',
           copy = {
@@ -16,6 +19,9 @@
             ['*'] = require('vim.ui.clipboard.osc52').paste('*'),
           },
         }
+    end
+
+    if is_wsl then
         -- Override `vim.ui.open` to simulate Windows behavior
         vim.ui.open = function(uri)
             -- Use `wslview` (or a similar tool) to open links in the Windows browser
@@ -73,7 +79,7 @@
                 end
             end,
         })
-    else
+    elseif not is_ssh then
         -- tmux forwards DISPLAY but not WAYLAND_DISPLAY. extraPackages includes
         -- xclip, so Neovim then owns the XWayland selection instead of the
         -- Hyprland clipboard. Import the compositor socket before the clipboard
