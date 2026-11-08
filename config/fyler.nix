@@ -10,7 +10,7 @@
         owner = "FylerOrg";
         repo = "fyler.nvim";
         rev = "main";
-        hash = "sha256-zSqo9RTEvbJwicBHfly3zyy+z4EOk7gYXQmaYnVj368=";
+        hash = "sha256-tXxwS0sIxv4Oj8oq3Yf6xyfptCX8ZutPVGXXrZ3xKeU=";
       };
       doCheck = false;
     })
