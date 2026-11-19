@@ -18,8 +18,8 @@ let
     git:
       fetch:
         prune: true
-      pagers:
-        - pager:  ${diffSoFancyWrapper}
+      diffRenderers:
+        - command: ${diffSoFancyWrapper}
           colorArg: always
           useConfig: false
     services:
@@ -27,6 +27,8 @@ let
   '';
 in
 {
+  dependencies.lazygit.packageFallback = true;
+
   plugins = {
     lazygit = {
       enable = true;

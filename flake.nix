@@ -51,7 +51,6 @@
                 gnupg
                 grok
                 imagemagick
-                lazygit
                 nix-direnv
                 nixfmt-tree
                 opencode2
