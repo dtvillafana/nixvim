@@ -19,6 +19,19 @@
             ['*'] = require('vim.ui.clipboard.osc52').paste('*'),
           },
         }
+    elseif vim.env.TMUX and vim.env.AGENTDECK_INSTANCE_ID then
+        -- A remote attach doesn't change the environment of an existing split.
+        -- Send clipboard yanks to the attached terminal as well as the native provider.
+        local copy_to_terminal = require('vim.ui.clipboard.osc52').copy('+')
+        vim.api.nvim_create_autocmd('TextYankPost', {
+            group = vim.api.nvim_create_augroup('AgentDeckClipboard', { clear = true }),
+            callback = function()
+                local event = vim.v.event
+                if event.operator == 'y' and (event.regname == "" or event.regname == "+" or event.regname == '"') then
+                    copy_to_terminal(event.regcontents)
+                end
+            end,
+        })
     end
 
     if is_wsl then
