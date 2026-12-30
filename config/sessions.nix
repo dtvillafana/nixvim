@@ -7,7 +7,7 @@
         owner = "stevearc";
         repo = "resession.nvim";
         rev = "master";
-        hash = "sha256-S5mN/1yzUjV76YTYB41aaTL1xuGEfTN2LpEsc28RhDM=";
+        hash = "sha256-zEw+5aS0t1hY74jINVayA43zp5HqTzMAD5wsh72EcLs=";
       };
     })
   ];

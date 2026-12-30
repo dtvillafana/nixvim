@@ -170,12 +170,12 @@ in
         enable = true;
         package = py.buildPythonPackage rec {
           pname = "django_template_lsp";
-          version = "1.2.2";
+          version = "1.3.1";
           format = "pyproject";
 
           src = py.fetchPypi {
             inherit pname version;
-            hash = "sha256-FdzLsz3H70y4ThZzvwWD1UUrspuMskZWO4xbpOFBXIM=";
+            hash = "sha256-AmHt6XSIAe2qaG5QhVBsACPzWIBqynnIKL385iHHmRQ=";
           };
 
           nativeBuildInputs = with py; [

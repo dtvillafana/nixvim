@@ -6,8 +6,8 @@ let
     src = pkgs.fetchFromGitHub {
       owner = "wharflab";
       repo = "tree-sitter-batch";
-      rev = "2aa22f00d7f5bbe58556b8eef0b1fc1629508603";
-      hash = "sha256-Q8R5gWeEYkdoROa/elBjVEn+Vz7HydDguGDN5C6o3Zw=";
+      rev = "5bfccb9ec37b510ff930ee5c02d716d71f70b44f";
+      hash = "sha256-a4fqWXJwfbNlQzvUVzpu6xlK/W6n7SdoAvmN9k+l75o=";
     };
     meta.homepage = "https://github.com/wharflab/tree-sitter-batch";
   };

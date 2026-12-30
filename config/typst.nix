@@ -12,8 +12,8 @@
       src = pkgs.fetchFromGitHub {
         owner = "al-kot";
         repo = "typst-preview.nvim";
-        rev = "59028097432682e8f619ed61b24333c6e5f79a97";
-        hash = "sha256-/zrxxTsw1R2phmTgW8fD8UWaMEMxNsYA3TYbmWQRGDw=";
+        rev = "4c88a9d5b49119b2a1927aaca1dd09f90cfb0638";
+        hash = "sha256-nGE8dubYYrhkmEnkoFBOW8+EDgzStLmFx+kRczcDXag=";
       };
       postPatch = ''
         substituteInPlace \

@@ -294,8 +294,8 @@ else
         src = pkgs.fetchFromGitHub {
           owner = "hamidi-dev";
           repo = "org-super-agenda.nvim";
-          rev = "a76b1ca965c019f74786a94be6c142fbb84b7719";
-          hash = "sha256-dBKG6TQ9Fd/jZGk0j4DQEHoF29VjpUT0gpAIDDJ/E8k=";
+          rev = "2bbf8d0c6f934a06352826db5b792944e0761c0e";
+          hash = "sha256-rD3GCtzQ8MJKzGKASLrtNAIPS/xulRhhIkmfV/9BuRs=";
         };
         doCheck = false;
       })

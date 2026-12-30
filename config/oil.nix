@@ -8,7 +8,7 @@
           owner = "dtvillafana";
           repo = "oil.nvim";
           rev = "master";
-          hash = "sha256-3W8uPPLKVnVfVFB06i1FMmhDVxd5v+hCiPu9ZOnogzg=";
+          hash = "sha256-wFhGXv+shl9VCUPWYMl7w7N7rJaeb8DNFbMoul2gIgI=";
         };
       };
       enable = true;
